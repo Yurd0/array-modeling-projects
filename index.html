@@ -11,9 +11,7 @@
     h2 { font-size: 21px; margin-top: 36px; border-bottom: 1px solid #cccccc; padding-bottom: 6px; }
     p { line-height: 1.6; }
     .lead { color: #444444; }
-    figure { margin: 24px 0; }
-    figure img { width: 100%; border: 1px solid #cccccc; filter: grayscale(1); }
-    figcaption { font-size: 14px; color: #555555; margin-top: 8px; }
+    .note { border: 1px dashed #bbbbbb; background: #fafafa; padding: 14px 16px; color: #444444; }
     code { background: #eeeeee; padding: 2px 5px; border-radius: 3px; font-size: 14px; }
     footer { margin-top: 40px; font-size: 13px; color: #666666; border-top: 1px solid #dddddd; padding-top: 14px; }
   </style>
@@ -34,37 +32,41 @@
     P(X = k) = C(M, k) · 0.5^M, которое при большом числе рядов приближается
     нормальным распределением со средним μ = M·p и дисперсией σ² = M·p·(1 − p).
   </p>
-  <figure>
-    <img src="assets/galton_histogram.png" alt="Гистограмма Доски Гальтона: 1000 шариков">
-    <figcaption>Гистограмма распределения 1000 шариков по столбцам (доска из 20 рядов, p = 0.5).</figcaption>
-  </figure>
-  <figure>
-    <img src="assets/galton_theory.png" alt="Эмпирическое распределение и теоретическая кривая">
-    <figcaption>Наложение теоретической кривой на эмпирическую гистограмму.</figcaption>
-  </figure>
+  <p>
+    Эксперимент: 20 рядов гвоздей, 1000 шариков. Гистограмма симметрична, максимум
+    приходится на столбец 10 — это ровно μ = 20 · 0.5. Наложение биномиальной и
+    нормальной кривых на эмпирическое распределение показывает их совпадение.
+  </p>
 
   <h2>Безопасный эксперимент с фейерверком</h2>
   <p>
     Для 50 залпов сгенерированы высоты взрыва (50–150 м), задержки запуска (0–10 с)
     и радиусы разлёта (10–30 м). Залпы выше 120 м считаются опасными: если таких
-    больше 20%, программа выводит предупреждение «ОПАСНО».
+    больше 20%, программа выводит предупреждение «ОПАСНО». Дополнительно считается
+    медиана, дисперсия и стандартное отклонение высот, а данные выгружаются в
+    <code>data/safety_report.csv</code>.
   </p>
-  <figure>
-    <img src="assets/firework_safety.png" alt="График залпов и линия безопасной высоты">
-    <figcaption>Залпы фейерверка: время запуска — высота взрыва. Пунктир — максимальная безопасная высота.</figcaption>
-  </figure>
+
+  <h2>Графики и данные</h2>
+  <p class="note">
+    Картинки и CSV-таблицы не хранятся в репозитории: их создаёт скрипт
+    <code>scripts/make_artifacts.py</code>. Запустите
+    <code>python scripts/make_artifacts.py</code> — в папках <code>assets/</code> и
+    <code>data/</code> появятся PNG-графики (гистограмма Доски Гальтона, эмпирика
+    против теории, разлёт и высоты залпов) и таблицы симуляций.
+  </p>
 
   <h2>Как запустить</h2>
   <p>
     Установите зависимости командой <code>pip install -r requirements.txt</code>,
     затем запустите любой модуль из папки <code>src/</code>: например,
-    <code>python src/galton_board.py</code>. Блокнот с 45 заданиями лежит в
-    <code>src/OP06_galton_firework_45.ipynb</code> и открывается в Google Colab.
+    <code>python src/galton_board.py</code>. Тесты: <code>python -m unittest discover -s tests -v</code>.
+    Блокнот с 45 заданиями — <code>src/OP06_galton_firework_45.ipynb</code>, открывается в Google Colab.
   </p>
 
   <footer>
-    Репозиторий: github.com/Yurd0/array-modeling-projects ·
-    Данные симуляций: папка data/ · Графики: папка assets/
+    Репозиторий: <a href="https://github.com/Yurd0/array-modeling-projects">github.com/Yurd0/array-modeling-projects</a> ·
+    Данные симуляций: папка data/ · Графики: папка assets/ · Релиз v1.0
   </footer>
 </main>
 </body>
