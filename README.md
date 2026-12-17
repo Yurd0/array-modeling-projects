@@ -86,18 +86,14 @@ print(dangerous_heights(salvo["heights"]))
 
 Гистограмма Доски Гальтона (1000 шариков, p = 0.5):
 
-```html
-<img src="assets/galton_histogram.svg" alt="Гистограмма Доски Гальтона" width="720">
-```
+![Гистограмма Доски Гальтона](assets/galton_histogram.svg)
 
 Наложение теоретической кривой на эмпирическое распределение и график залпов
 фейерверка с безопасным пределом:
 
-```html
-<img src="assets/galton_theory.svg" alt="Эмпирика и теория" width="720">
-<img src="assets/firework_safety.svg" alt="Безопасность фейерверка" width="720">
-<img src="assets/firework_spread.svg" alt="Разлёт залпов фейерверка" width="720">
-```
+![Эмпирика и теория](assets/galton_theory.svg)
+![Безопасность фейерверка](assets/firework_safety.svg)
+![Разлёт залпов фейерверка](assets/firework_spread.svg)
 
 ## Прогресс: чеклист 45 заданий
 
