@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>array-modeling-projects — Доска Гальтона и безопасный фейерверк</title>
+  <style>
+    body { font-family: Georgia, "Times New Roman", serif; background: #f5f5f5; color: #1a1a1a; margin: 0; }
+    main { max-width: 900px; margin: 0 auto; padding: 32px 20px 56px; background: #ffffff; }
+    h1 { font-size: 28px; margin-bottom: 6px; }
+    h2 { font-size: 21px; margin-top: 36px; border-bottom: 1px solid #cccccc; padding-bottom: 6px; }
+    p { line-height: 1.6; }
+    .lead { color: #444444; }
+    figure { margin: 24px 0; }
+    figure img { width: 100%; border: 1px solid #cccccc; filter: grayscale(1); }
+    figcaption { font-size: 14px; color: #555555; margin-top: 8px; }
+    code { background: #eeeeee; padding: 2px 5px; border-radius: 3px; font-size: 14px; }
+    footer { margin-top: 40px; font-size: 13px; color: #666666; border-top: 1px solid #dddddd; padding-top: 14px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Доска Гальтона и безопасный эксперимент с фейерверком</h1>
+  <p class="lead">
+    Учебный проект по дисциплине ОП.06 «Основы алгоритмизации и программирования»:
+    обработка одномерных массивов, моделирование нормального распределения и анализ
+    безопасности пиротехнического шоу. Все графики выполнены в оттенках серого.
+  </p>
+
+  <h2>Доска Гальтона</h2>
+  <p>
+    Шарик на каждом гвоздике с вероятностью 0.5 уходит влево или вправо, поэтому
+    номер нижнего столбца подчиняется биномиальному распределению
+    P(X = k) = C(M, k) · 0.5^M, которое при большом числе рядов приближается
+    нормальным распределением со средним μ = M·p и дисперсией σ² = M·p·(1 − p).
+  </p>
+  <figure>
+    <img src="assets/galton_histogram.png" alt="Гистограмма Доски Гальтона: 1000 шариков">
+    <figcaption>Гистограмма распределения 1000 шариков по столбцам (доска из 20 рядов, p = 0.5).</figcaption>
+  </figure>
+  <figure>
+    <img src="assets/galton_theory.png" alt="Эмпирическое распределение и теоретическая кривая">
+    <figcaption>Наложение теоретической кривой на эмпирическую гистограмму.</figcaption>
+  </figure>
+
+  <h2>Безопасный эксперимент с фейерверком</h2>
+  <p>
+    Для 50 залпов сгенерированы высоты взрыва (50–150 м), задержки запуска (0–10 с)
+    и радиусы разлёта (10–30 м). Залпы выше 120 м считаются опасными: если таких
+    больше 20%, программа выводит предупреждение «ОПАСНО».
+  </p>
+  <figure>
+    <img src="assets/firework_safety.png" alt="График залпов и линия безопасной высоты">
+    <figcaption>Залпы фейерверка: время запуска — высота взрыва. Пунктир — максимальная безопасная высота.</figcaption>
+  </figure>
+
+  <h2>Как запустить</h2>
+  <p>
+    Установите зависимости командой <code>pip install -r requirements.txt</code>,
+    затем запустите любой модуль из папки <code>src/</code>: например,
+    <code>python src/galton_board.py</code>. Блокнот с 45 заданиями лежит в
+    <code>src/OP06_galton_firework_45.ipynb</code> и открывается в Google Colab.
+  </p>
+
+  <footer>
+    Репозиторий: github.com/Yurd0/array-modeling-projects ·
+    Данные симуляций: папка data/ · Графики: папка assets/
+  </footer>
+</main>
+</body>
+</html>
