@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Segoe UI,Arial,sans-serif" font-size="11">
+<rect width="720" height="400" fill="#ffffff"/>
+<text x="360" y="22" text-anchor="middle" font-size="14" fill="#111">Доска Гальтона: 1000 шариков, 20 рядов, p = 0,5</text>
+<line x1="64" y1="352.0" x2="702" y2="352.0" stroke="#e2e2e2"/>
+<text x="56" y="356.0" text-anchor="end" fill="#555">0</text>
+<line x1="64" y1="262.3" x2="702" y2="262.3" stroke="#e2e2e2"/>
+<text x="56" y="266.3" text-anchor="end" fill="#555">50</text>
+<line x1="64" y1="172.7" x2="702" y2="172.7" stroke="#e2e2e2"/>
+<text x="56" y="176.7" text-anchor="end" fill="#555">100</text>
+<line x1="64" y1="83.0" x2="702" y2="83.0" stroke="#e2e2e2"/>
+<text x="56" y="87.0" text-anchor="end" fill="#555">150</text>
+<rect x="68.3" y="352.0" width="21.9" height="0.0" fill="#7a7a7a"/>
+<text x="79.2" y="368" text-anchor="middle" fill="#555">0</text>
+<rect x="98.6" y="352.0" width="21.9" height="0.0" fill="#7a7a7a"/>
+<rect x="129.0" y="352.0" width="21.9" height="0.0" fill="#7a7a7a"/>
+<text x="140.0" y="368" text-anchor="middle" fill="#555">2</text>
+<rect x="159.4" y="352.0" width="21.9" height="0.0" fill="#7a7a7a"/>
+<rect x="189.8" y="350.2" width="21.9" height="1.8" fill="#7a7a7a"/>
+<text x="200.7" y="368" text-anchor="middle" fill="#555">4</text>
+<rect x="220.2" y="326.9" width="21.9" height="25.1" fill="#7a7a7a"/>
+<rect x="250.5" y="280.3" width="21.9" height="71.7" fill="#7a7a7a"/>
+<text x="261.5" y="368" text-anchor="middle" fill="#555">6</text>
+<rect x="280.9" y="199.6" width="21.9" height="152.4" fill="#7a7a7a"/>
+<rect x="311.3" y="136.8" width="21.9" height="215.2" fill="#7a7a7a"/>
+<text x="322.2" y="368" text-anchor="middle" fill="#555">8</text>
+<rect x="341.7" y="61.5" width="21.9" height="290.5" fill="#7a7a7a"/>
+<rect x="372.1" y="40.0" width="21.9" height="312.0" fill="#7a7a7a"/>
+<text x="383.0" y="368" text-anchor="middle" fill="#555">10</text>
+<rect x="402.4" y="56.1" width="21.9" height="295.9" fill="#7a7a7a"/>
+<rect x="432.8" y="133.2" width="21.9" height="218.8" fill="#7a7a7a"/>
+<text x="443.8" y="368" text-anchor="middle" fill="#555">12</text>
+<rect x="463.2" y="224.7" width="21.9" height="127.3" fill="#7a7a7a"/>
+<rect x="493.6" y="294.6" width="21.9" height="57.4" fill="#7a7a7a"/>
+<text x="504.5" y="368" text-anchor="middle" fill="#555">14</text>
+<rect x="524.0" y="339.4" width="21.9" height="12.6" fill="#7a7a7a"/>
+<rect x="554.3" y="344.8" width="21.9" height="7.2" fill="#7a7a7a"/>
+<text x="565.3" y="368" text-anchor="middle" fill="#555">16</text>
+<rect x="584.7" y="348.4" width="21.9" height="3.6" fill="#7a7a7a"/>
+<rect x="615.1" y="350.2" width="21.9" height="1.8" fill="#7a7a7a"/>
+<text x="626.0" y="368" text-anchor="middle" fill="#555">18</text>
+<rect x="645.5" y="352.0" width="21.9" height="0.0" fill="#7a7a7a"/>
+<rect x="675.9" y="352.0" width="21.9" height="0.0" fill="#7a7a7a"/>
+<text x="686.8" y="368" text-anchor="middle" fill="#555">20</text>
+<line x1="64" y1="352" x2="702" y2="352" stroke="#333"/>
+<line x1="64" y1="40" x2="64" y2="352" stroke="#333"/>
+<text x="360" y="390" text-anchor="middle" fill="#333">Номер столбца</text>
+<text x="18" y="196" text-anchor="middle" fill="#333" transform="rotate(-90 18 196)">Число шариков</text>
+</svg>
