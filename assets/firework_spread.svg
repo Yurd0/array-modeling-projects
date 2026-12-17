@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Segoe UI,Arial,sans-serif" font-size="11">
+<rect width="720" height="400" fill="#ffffff"/>
+<text x="360" y="22" text-anchor="middle" font-size="14" fill="#111">Разлёт залпов фейерверка</text>
+<line x1="64" y1="352.0" x2="702" y2="352.0" stroke="#e8e8e8"/>
+<text x="56" y="356.0" text-anchor="end" fill="#555">0</text>
+<line x1="64" y1="274.0" x2="702" y2="274.0" stroke="#e8e8e8"/>
+<text x="56" y="278.0" text-anchor="end" fill="#555">10</text>
+<line x1="64" y1="196.0" x2="702" y2="196.0" stroke="#e8e8e8"/>
+<text x="56" y="200.0" text-anchor="end" fill="#555">20</text>
+<line x1="64" y1="118.0" x2="702" y2="118.0" stroke="#e8e8e8"/>
+<text x="56" y="122.0" text-anchor="end" fill="#555">30</text>
+<line x1="64" y1="40.0" x2="702" y2="40.0" stroke="#e8e8e8"/>
+<text x="56" y="44.0" text-anchor="end" fill="#555">40</text>
+<rect x="65.8" y="62.6" width="9.2" height="289.4" fill="#9a9a9a"/>
+<rect x="78.5" y="114.9" width="9.2" height="237.1" fill="#9a9a9a"/>
+<rect x="91.3" y="223.3" width="9.2" height="128.7" fill="#9a9a9a"/>
+<rect x="104.1" y="47.8" width="9.2" height="304.2" fill="#9a9a9a"/>
+<rect x="116.8" y="95.4" width="9.2" height="256.6" fill="#9a9a9a"/>
+<text x="121.4" y="368" text-anchor="middle" fill="#555">5</text>
+<rect x="129.6" y="111.0" width="9.2" height="241.0" fill="#9a9a9a"/>
+<rect x="142.3" y="177.3" width="9.2" height="174.7" fill="#9a9a9a"/>
+<rect x="155.1" y="221.7" width="9.2" height="130.3" fill="#9a9a9a"/>
+<rect x="167.9" y="265.4" width="9.2" height="86.6" fill="#9a9a9a"/>
+<rect x="180.6" y="64.2" width="9.2" height="287.8" fill="#9a9a9a"/>
+<text x="185.2" y="368" text-anchor="middle" fill="#555">10</text>
+<rect x="193.4" y="175.7" width="9.2" height="176.3" fill="#9a9a9a"/>
+<rect x="206.1" y="238.9" width="9.2" height="113.1" fill="#9a9a9a"/>
+<rect x="218.9" y="213.2" width="9.2" height="138.8" fill="#9a9a9a"/>
+<rect x="231.7" y="145.3" width="9.2" height="206.7" fill="#9a9a9a"/>
+<rect x="244.4" y="245.1" width="9.2" height="106.9" fill="#9a9a9a"/>
+<text x="249.0" y="368" text-anchor="middle" fill="#555">15</text>
+<rect x="257.2" y="75.9" width="9.2" height="276.1" fill="#9a9a9a"/>
+<rect x="269.9" y="100.1" width="9.2" height="251.9" fill="#9a9a9a"/>
+<rect x="282.7" y="110.2" width="9.2" height="241.8" fill="#9a9a9a"/>
+<rect x="295.5" y="182.0" width="9.2" height="170.0" fill="#9a9a9a"/>
+<rect x="308.2" y="132.8" width="9.2" height="219.2" fill="#9a9a9a"/>
+<text x="312.8" y="368" text-anchor="middle" fill="#555">20</text>
+<rect x="321.0" y="143.7" width="9.2" height="208.3" fill="#9a9a9a"/>
+<rect x="333.7" y="127.4" width="9.2" height="224.6" fill="#9a9a9a"/>
+<rect x="346.5" y="268.5" width="9.2" height="83.5" fill="#9a9a9a"/>
+<rect x="359.3" y="185.9" width="9.2" height="166.1" fill="#9a9a9a"/>
+<rect x="372.0" y="279.5" width="9.2" height="72.5" fill="#9a9a9a"/>
+<text x="376.6" y="368" text-anchor="middle" fill="#555">25</text>
+<rect x="384.8" y="166.4" width="9.2" height="185.6" fill="#9a9a9a"/>
+<rect x="397.5" y="206.9" width="9.2" height="145.1" fill="#9a9a9a"/>
+<rect x="410.3" y="253.7" width="9.2" height="98.3" fill="#9a9a9a"/>
+<rect x="423.1" y="263.9" width="9.2" height="88.1" fill="#9a9a9a"/>
+<rect x="435.8" y="143.0" width="9.2" height="209.0" fill="#9a9a9a"/>
+<text x="440.4" y="368" text-anchor="middle" fill="#555">30</text>
+<rect x="448.6" y="246.7" width="9.2" height="105.3" fill="#9a9a9a"/>
+<rect x="461.3" y="58.7" width="9.2" height="293.3" fill="#9a9a9a"/>
+<rect x="474.1" y="144.5" width="9.2" height="207.5" fill="#9a9a9a"/>
+<rect x="486.9" y="203.0" width="9.2" height="149.0" fill="#9a9a9a"/>
+<rect x="499.6" y="142.2" width="9.2" height="209.8" fill="#9a9a9a"/>
+<text x="504.2" y="368" text-anchor="middle" fill="#555">35</text>
+<rect x="512.4" y="284.1" width="9.2" height="67.9" fill="#9a9a9a"/>
+<rect x="525.1" y="50.1" width="9.2" height="301.9" fill="#9a9a9a"/>
+<rect x="537.9" y="169.5" width="9.2" height="182.5" fill="#9a9a9a"/>
+<rect x="550.7" y="94.6" width="9.2" height="257.4" fill="#9a9a9a"/>
+<rect x="563.4" y="269.3" width="9.2" height="82.7" fill="#9a9a9a"/>
+<text x="568.0" y="368" text-anchor="middle" fill="#555">40</text>
+<rect x="576.2" y="167.9" width="9.2" height="184.1" fill="#9a9a9a"/>
+<rect x="588.9" y="167.1" width="9.2" height="184.9" fill="#9a9a9a"/>
+<rect x="601.7" y="55.6" width="9.2" height="296.4" fill="#9a9a9a"/>
+<rect x="614.5" y="146.9" width="9.2" height="205.1" fill="#9a9a9a"/>
+<rect x="627.2" y="171.0" width="9.2" height="181.0" fill="#9a9a9a"/>
+<text x="631.8" y="368" text-anchor="middle" fill="#555">45</text>
+<rect x="640.0" y="223.3" width="9.2" height="128.7" fill="#9a9a9a"/>
+<rect x="652.7" y="206.9" width="9.2" height="145.1" fill="#9a9a9a"/>
+<rect x="665.5" y="159.3" width="9.2" height="192.7" fill="#9a9a9a"/>
+<rect x="678.3" y="180.4" width="9.2" height="171.6" fill="#9a9a9a"/>
+<rect x="691.0" y="284.1" width="9.2" height="67.9" fill="#9a9a9a"/>
+<text x="695.6" y="368" text-anchor="middle" fill="#555">50</text>
+<line x1="64" y1="157.0" x2="702" y2="157.0" stroke="#333" stroke-width="1.3" stroke-dasharray="7 5"/>
+<text x="702" y="151.0" text-anchor="end" fill="#333">предел 25 м</text>
+<line x1="64" y1="352" x2="702" y2="352" stroke="#333"/>
+<line x1="64" y1="40" x2="64" y2="352" stroke="#333"/>
+<text x="360" y="390" text-anchor="middle" fill="#333">Номер залпа</text>
+<text x="18" y="196" text-anchor="middle" fill="#333" transform="rotate(-90 18 196)">Разлёт, м</text>
+</svg>

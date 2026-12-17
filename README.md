@@ -18,7 +18,7 @@ array-modeling-projects/
 │   ├── firework.py         # задания 28-36: безопасный фейерверк
 │   └── array_utils.py      # задания 37-39: numpy-векторизация, тесты
 ├── data/                   # CSV-результаты симуляций
-├── assets/                 # графики (PNG, grayscale)
+├── assets/                 # графики (SVG, grayscale)
 ├── docs/                   # отчёт по работе
 ├── index.html              # демонстрационная страница для GitHub Pages
 ├── requirements.txt
@@ -59,7 +59,7 @@ python src/galton_board.py
 python src/firework.py
 ```
 
-Или откройте блокнот `src/OP06_galton_firework_45.ipynb` в Google Colab и выполните
+Блокнот `OP06_galton_firework_45.ipynb` (45 ячеек) приложен к ответу на задание в Moodle — откройте его в Google Colab и выполните
 ячейки по порядку — каждая ячейка соответствует одному из 45 заданий.
 
 ## Примеры использования
@@ -87,15 +87,16 @@ print(dangerous_heights(salvo["heights"]))
 Гистограмма Доски Гальтона (1000 шариков, p = 0.5):
 
 ```html
-<img src="assets/galton_histogram.png" alt="Гистограмма Доски Гальтона" width="720">
+<img src="assets/galton_histogram.svg" alt="Гистограмма Доски Гальтона" width="720">
 ```
 
 Наложение теоретической кривой на эмпирическое распределение и график залпов
 фейерверка с безопасным пределом:
 
 ```html
-<img src="assets/galton_theory.png" alt="Эмпирика и теория" width="720">
-<img src="assets/firework_safety.png" alt="Безопасность фейерверка" width="720">
+<img src="assets/galton_theory.svg" alt="Эмпирика и теория" width="720">
+<img src="assets/firework_safety.svg" alt="Безопасность фейерверка" width="720">
+<img src="assets/firework_spread.svg" alt="Разлёт залпов фейерверка" width="720">
 ```
 
 ## Прогресс: чеклист 45 заданий
