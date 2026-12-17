@@ -14,7 +14,9 @@
     .note { border: 1px dashed #bbbbbb; background: #fafafa; padding: 14px 16px; color: #444444; }
     code { background: #eeeeee; padding: 2px 5px; border-radius: 3px; font-size: 14px; }
     footer { margin-top: 40px; font-size: 13px; color: #666666; border-top: 1px solid #dddddd; padding-top: 14px; }
-  </style>
+  
+  .gallery img { width: 100%; height: auto; border: 1px solid #dddddd; margin: 12px 0; display: block; }
+</style>
 </head>
 <body>
 <main>
@@ -49,19 +51,26 @@
 
   <h2>Графики и данные</h2>
   <p class="note">
-    Картинки и CSV-таблицы не хранятся в репозитории: их создаёт скрипт
+    Графики и CSV-таблицы лежат в репозитории (assets/ — SVG, data/ — CSV); заново их собирает скрипт
     <code>scripts/make_artifacts.py</code>. Запустите
     <code>python scripts/make_artifacts.py</code> — в папках <code>assets/</code> и
-    <code>data/</code> появятся PNG-графики (гистограмма Доски Гальтона, эмпирика
+    <code>data/</code> появятся SVG-графики (гистограмма Доски Гальтона, эмпирика
     против теории, разлёт и высоты залпов) и таблицы симуляций.
   </p>
 
-  <h2>Как запустить</h2>
+  <h2>Галерея графиков</h2>
+<section class="gallery">
+  <img src="assets/galton_histogram.svg" alt="Гистограмма Доски Гальтона">
+  <img src="assets/galton_theory.svg" alt="Эмпирическое и теоретическое распределение">
+  <img src="assets/firework_safety.svg" alt="Безопасность залпов фейерверка">
+  <img src="assets/firework_spread.svg" alt="Разлёт залпов фейерверка">
+</section>
+<h2>Как запустить</h2>
   <p>
     Установите зависимости командой <code>pip install -r requirements.txt</code>,
     затем запустите любой модуль из папки <code>src/</code>: например,
     <code>python src/galton_board.py</code>. Тесты: <code>python -m unittest discover -s tests -v</code>.
-    Блокнот с 45 заданиями — <code>src/OP06_galton_firework_45.ipynb</code>, открывается в Google Colab.
+    Блокнот с 45 заданиями <code>OP06_galton_firework_45.ipynb</code> приложен к ответу на задание в Moodle, открывается в Google Colab.
   </p>
 
   <footer>
