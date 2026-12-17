@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+
+# Colab / Jupyter
+.drive/
+.config/
+*.log
+
+# Временные файлы
+*.tmp
+
+# Системное
+.DS_Store
+Thumbs.db
